@@ -1,4 +1,4 @@
-# 기어 오버핀 개인정보처리방침
+# 걸치기 계산기 개인정보처리방침
 
 https://benjaminoh.github.io/gear-pin-privacy/
 
